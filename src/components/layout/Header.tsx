@@ -1,11 +1,14 @@
 import { useEffect, useState } from 'react'
 import Logo from '../ui/Logo'
 
+const home = import.meta.env.BASE_URL
+
 const links = [
-  { label: 'Inicio', href: '#inicio' },
-  { label: 'Clientes', href: '#clientes' },
-  { label: 'Precios', href: '#precios' },
-  { label: 'Preguntas', href: '#preguntas' },
+  { label: 'Inicio', href: `${home}#inicio` },
+  { label: 'Clientes', href: `${home}#clientes` },
+  { label: 'Precios', href: `${home}#precios` },
+  { label: 'Preguntas', href: `${home}#preguntas` },
+  { label: 'Blog', href: `${home}blog/` },
 ]
 
 const bar = 'h-0.5 w-[27px] bg-[#d9d9d9] transition duration-250'
@@ -25,7 +28,7 @@ export default function Header() {
     // Fijo: acompaña el scroll. El glass está en la barra (backdrop-blur).
     <header className="fixed inset-x-0 top-8 z-50">
       <div className="relative mx-auto flex h-[75px] w-[min(calc(100%_-_48px),1180px)] items-center justify-between rounded-md bg-black/35 py-2.5 pl-3.5 pr-[18px] backdrop-blur-xl md:bg-black/60">
-        <a href="#inicio" onClick={close} aria-label="Ir al inicio">
+        <a href={`${home}#inicio`} onClick={close} aria-label="Ir al inicio">
           <Logo />
         </a>
 
@@ -45,7 +48,7 @@ export default function Header() {
         <nav
           id="menu-principal"
           className={`absolute inset-x-0 top-[74px] grid overflow-hidden rounded-b-md bg-[#2e2e2e] px-[21px] transition-all duration-300 md:static md:visible md:flex md:max-h-none md:w-auto md:gap-[34px] md:overflow-visible md:bg-transparent md:p-0 md:opacity-100 ${
-            open ? 'visible max-h-[250px] pb-[18px] pt-2 opacity-100' : 'invisible max-h-0 opacity-0'
+            open ? 'visible max-h-[320px] pb-[18px] pt-2 opacity-100' : 'invisible max-h-0 opacity-0'
           }`}
         >
           {links.map((l) => (

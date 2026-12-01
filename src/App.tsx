@@ -1,7 +1,7 @@
 import { useState } from "react";
 import Header from "./components/layout/Header";
 import Hero from "./components/sections/Hero";
-import Logo from "./components/ui/Logo";
+import Footer from "./components/layout/Footer";
 
 const asset = (name: string) => `${import.meta.env.BASE_URL}assets/${name}`
 
@@ -185,20 +185,7 @@ function App() {
         </a>
       </section>
 
-      <footer>
-        <div className="page-width footer__content">
-          <Logo large />
-          <a
-            className="instagram"
-            href="https://instagram.com/estudio.gleba_"
-            target="_blank"
-            rel="noreferrer"
-          >
-            <img src={asset("instagram-icon.png")} alt="" />
-            <span>estudio.gleba_.</span>
-          </a>
-        </div>
-      </footer>
+      <Footer />
     </main>
   );
 }

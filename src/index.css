@@ -140,7 +140,8 @@
 }
 
 .section-heading h2,
-.faq h2 {
+.faq h2,
+.blog h1 {
   font-size: var(--text-title);
   font-weight: var(--font-weight-title);
   line-height: 0.873;
@@ -424,6 +425,27 @@
   padding-bottom: 22px;
 }
 
+.blog {
+  padding: 150px 0 45px;
+}
+
+.blog__card {
+  display: grid;
+  min-height: 200px;
+  place-items: center;
+  align-content: center;
+  gap: 14px;
+  padding: 40px 24px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.blog__soon {
+  font-size: var(--text-lead);
+  font-weight: var(--font-weight-body);
+  line-height: 1.09;
+}
+
 .contact {
   display: grid;
   grid-template-columns: 1fr 114px;
@@ -556,6 +578,14 @@ footer {
     width: 150px;
     height: 150px;
   }
+
+  .blog {
+    padding: 170px 0 70px;
+  }
+
+  .blog__card {
+    min-height: 260px;
+  }
 }
 
 @media (max-width: 480px) {
@@ -580,9 +610,6 @@ footer {
     padding-left: 12px;
   }
 
-  .plan__price strong {
-  }
-
   .contact {
     width: min(calc(100% - 20px), 430px);
     grid-template-columns: 1fr 100px;
@@ -601,9 +628,6 @@ footer {
 
   .footer__content {
     width: min(calc(100% - 30px), 1180px);
-  }
-
-  .instagram {
   }
 
 }
