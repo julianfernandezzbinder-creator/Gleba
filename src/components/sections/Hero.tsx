@@ -10,15 +10,15 @@ export default function Hero() {
     >
       
       <img
-        src={asset('hero-wave-left.svg')}
-        alt=""
-        className="pointer-events-none absolute -left-[250px] bottom-0 w-[746px] max-w-none md:-left-[40px]"
-      />
-      
-      <img
         src={asset('hero-wave-right.svg')}
         alt=""
-        className="pointer-events-none absolute -right-[0px] bottom-0 hidden w-[746px] max-w-none md:block"
+        className="pointer-events-none absolute -left-[250px] bottom-0 w-[746px] max-w-none md:-left-[120px]"
+      />
+
+      <img
+        src={asset('hero-wave-left.svg')}
+        alt=""
+        className="pointer-events-none absolute -right-[80px] -bottom-[60px] hidden w-[746px] max-w-none md:block"
       />
 
       <div className="relative z-[2] mx-auto w-[min(calc(100%_-_40px),1180px)]">

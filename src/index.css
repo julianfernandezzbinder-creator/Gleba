@@ -103,7 +103,7 @@
   border: 1px solid #044bd9;
   border-radius: 60px;
   background: #060606;
-  box-shadow: 0 0 12px rgb(252 51 97 / 16%);
+  /*box-shadow: 0 0 12px rgb(252 51 97 / 16%);*/
   font-size: var(--text-button);
   line-height: 1;
   transition:
@@ -310,7 +310,7 @@
   min-height: 125px;
   padding: 14px;
   border-radius: 9px;
-  box-shadow: 0 4px 9px 6px rgb(0 0 0 / 45%);
+  /*box-shadow: 0 4px 9px 6px rgb(0 0 0 / 45%);*/
 }
 
 .plan h3 {
@@ -435,7 +435,7 @@
   background:
     linear-gradient(#0c0c0c, #0c0c0c) padding-box,
     linear-gradient(115deg, #044bd9, #8148b3 35%, #fc3361 70%, #ffb933) border-box;
-  box-shadow: 0 4px 9px 6px rgb(0 0 0 / 45%);
+  /*box-shadow: 0 4px 9px 6px rgb(0 0 0 / 45%);*/
 }
 
 .contact h2 {
@@ -517,7 +517,7 @@ footer {
 
   .project-card:hover {
     transform: translateY(-2px);
-    box-shadow: 0 0 12px rgb(252 51 97 / 16%);
+    /*box-shadow: 0 0 12px rgb(252 51 97 / 16%);*/
     background:
       linear-gradient(#0c0c0c, #0c0c0c) padding-box,
       linear-gradient(#fc3361, #fc3361) border-box;
