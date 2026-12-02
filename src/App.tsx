@@ -206,12 +206,11 @@ function App() {
             </a>
           </div>
           <a
-            className="whatsapp"
-            href={whatsappUrl}
-            target="_blank"
-            rel="noreferrer"
-            aria-label="Contactar por WhatsApp"
-          >
+              className="outline-button outline-button--square"
+              href="https://wa.me/5491164739883"
+              target="_blank"
+              rel="noreferrer"
+            >
             <img src={asset("whatsapp-icon.svg")} alt="" />
           </a>
         </section>
