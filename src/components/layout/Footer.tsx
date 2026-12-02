@@ -9,12 +9,12 @@ export default function Footer() {
         <Logo large />
         <a
           className="instagram"
-          href="https://instagram.com/estudio.gleba_"
+          href="https://www.instagram.com/estudio.gleba/"
           target="_blank"
           rel="noreferrer"
         >
           <img src={asset('instagram-icon.png')} alt="" />
-          <span>estudio.gleba_.</span>
+          <span>estudio.gleba</span>
         </a>
       </div>
     </footer>

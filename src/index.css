@@ -134,6 +134,24 @@
   pointer-events: none;
 }
 
+.clients__mesh--right {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .clients__mesh {
+    width: clamp(380px, 48vw, 900px);
+    height: auto;
+    top: 115px;
+  }
+
+  .clients__mesh--right {
+    display: block;
+    left: auto;
+    right: -25px;
+  }
+}
+
 .section-heading {
   position: relative;
   z-index: 1;
