@@ -205,14 +205,9 @@ function App() {
               ¡Empecemos!
             </a>
           </div>
-          <a
-              className="outline-button outline-button--square"
-              href="https://wa.me/5491164739883"
-              target="_blank"
-              rel="noreferrer"
-            >
+          <div className="whatsapp" aria-hidden="true">
             <img src={asset("whatsapp-icon.svg")} alt="" />
-          </a>
+          </div>
         </section>
       </main>
       <Footer />
