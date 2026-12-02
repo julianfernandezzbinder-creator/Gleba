@@ -4,6 +4,11 @@ import Hero from "./components/sections/Hero";
 import Footer from "./components/layout/Footer";
 
 const asset = (name: string) => `${import.meta.env.BASE_URL}assets/${name}`;
+const WHATSAPP_NUMBER = "5491164739883";
+const isMobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+const whatsappUrl = isMobile
+  ? `https://wa.me/${WHATSAPP_NUMBER}`
+  : `https://web.whatsapp.com/send?phone=${WHATSAPP_NUMBER}`;
 
 const projects = [
   {
@@ -193,14 +198,16 @@ function App() {
             </p>
             <a
               className="outline-button outline-button--square"
-              href="mailto:estudio.gleba@gmail.com"
+              href="https://wa.me/5491164739883"
+              target="_blank"
+              rel="noreferrer"
             >
               ¡Empecemos!
             </a>
           </div>
           <a
             className="whatsapp"
-            href="https://wa.me/5491164739883"
+            href={whatsappUrl}
             target="_blank"
             rel="noreferrer"
             aria-label="Contactar por WhatsApp"
